@@ -1,0 +1,24 @@
+[
+  {
+    "source_image": "company_fr.png",
+    "language": "fr",
+    "extracted_data": {
+      "company_name": "NOVA TECH SERVICES SARL",
+      "tax_id": "1847263X/A/M/000",
+      "address": "12, avenue des Jasmins, 3000 Sfax, Tunisie"
+    },
+    "ocr_mean_confidence": 94.17,
+    "raw_ocr_text": "FICHE D'IDENTIFICATION DE L'ENTREPRISE\nInformations administratives\n\nNom de l'entreprise : NOVA TECH SERVICES SARL\n\nMatricule fiscal : 1847263X/A/M/000\n\nAdresse : 12, avenue des Jasmins, 3000 Sfax, Tunisie\nDocument fictif créé exclusivement pour un test OCR."
+  },
+  {
+    "source_image": "company_ar.png",
+    "language": "ar",
+    "extracted_data": {
+      "company_name": "شركة الأفق الرقمي للخدمات",
+      "tax_id": null,
+      "address": "نهج الزيتون، عدد 25، 4000 سوسة، تونس"
+    },
+    "ocr_mean_confidence": 64.39,
+    "raw_ocr_text": "بطاقة تعريف الشركة\n\nالمعلومات الإدارية\n\nاسم الشركة ل شركة الأفق الرقمي للخدمات\n\nالمعرف !1 لجبائي 1 00 اناالا ا173905590\n\nالعنوان [] نهج الزيتون, عدد 25, 4000 سوسة, تونس\nوقة لترفية أتشلك حرا تحار صرف القوتي على اموس ا"
+  }
+]
